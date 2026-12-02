@@ -5,7 +5,7 @@
 </div>
 
 <h3> 👨🏻‍💻 &nbsp;About Me </h3>
-Hello World! My Name is Davin aka Avux , I'm 21 years old from Sidoarjo, Jawa Timur, Indonesia. Sometimes I work on some projects when I have the time to spare. I love figuring out new ways of doing things and letting my ideas come to life.
+Hello World! My Name is Davin aka Avux , I'm 22 years old from Sidoarjo, Jawa Timur, Indonesia. Sometimes I work on some projects when I have the time to spare. I love figuring out new ways of doing things and letting my ideas come to life.
 
 ## 📁 Information
 
